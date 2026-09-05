@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="162" viewBox="0 0 880 162" role="img" aria-labelledby="title desc">
+ <title id="title">홍승준 · Backend Developer</title><desc id="desc">Java, Kotlin, Spring, SQL, Kafka</desc>
+ <rect x="0.5" y="0.5" width="879" height="161" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+ <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+ <rect x="30" y="27" width="22" height="3" rx="1.5" fill="#2563eb"/>
+ <text x="62" y="33" font-size="11" letter-spacing="2" fill="#475569">BACKEND DEVELOPER</text>
+ <text x="29" y="82" font-size="34" font-weight="600" letter-spacing="-0.8" fill="#172033">Hong Seungjun</text>
+ <rect x="30" y="111" width="61" height="27" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="60.5" y="129" text-anchor="middle" font-size="12" fill="#475569">Java</text><rect x="99" y="111" width="70" height="27" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="134.0" y="129" text-anchor="middle" font-size="12" fill="#475569">Kotlin</text><rect x="177" y="111" width="76" height="27" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="215.0" y="129" text-anchor="middle" font-size="12" fill="#475569">Spring</text><rect x="261" y="111" width="57" height="27" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="289.5" y="129" text-anchor="middle" font-size="12" fill="#475569">SQL</text><rect x="326" y="111" width="70" height="27" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="361.0" y="129" text-anchor="middle" font-size="12" fill="#475569">Kafka</text>
+ <g stroke="#e2e8f0" stroke-width="1.5" fill="#ffffff"><path d="M728 55H783V107H833" fill="none"/><rect x="706" y="43" width="42" height="25" rx="5"/><rect x="766" y="94" width="42" height="25" rx="5"/><rect x="813" y="42" width="36" height="25" rx="5"/><path d="M748 55H813" fill="none"/></g>
+ <circle cx="783" cy="55" r="4" fill="#2563eb"/>
+ </g></svg>
